@@ -1,11 +1,5 @@
-# StockScope — Stock Price Analysis & Trend Dashboard
+# StockScope — Stock Price Analysis
 **CODTECH Intern ID:** CITS9000
-
-
-**Live App:** https://codtech-stock-price-analysis-xa9opm9xgelfok5kp7dfr8.streamlit.app/
-
-**GitHub Repository:** https://github.com/Akshay080107/CODTECH-Stock-Price-Analysis
-CODTECH Internship Project 16: Stock Price Analysis and Trend
 
 Project Overview
 
